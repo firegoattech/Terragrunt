@@ -3,9 +3,12 @@ include "root" {
   expose = true
 }
 
-
 dependency "vpc" {
   config_path = "../../../vpc/main"
+  mock_outputs = {
+    private_subnet_ids = ["mock-private-subnet"]
+    public_subnet_ids  = ["mock-public-subnet"]
+  }
 }
 
 terraform {
