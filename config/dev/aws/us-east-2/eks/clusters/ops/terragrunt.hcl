@@ -3,6 +3,7 @@ include "root" {
   expose = true
 }
 
+
 dependency "vpc" {
   config_path = "../../../vpc/main"
 }
@@ -25,6 +26,7 @@ locals {
     local.env_cfg.locals.tags,
     local.aws_cfg.locals.tags,
     local.region_cfg.locals.tags,
+    local.cluster_cfg.locals.tags,
     local.local_tags
   )
 }
