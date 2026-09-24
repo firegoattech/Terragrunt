@@ -9,6 +9,10 @@ terraform {
 
 dependency "cluster" {
   config_path = "../../"
+  mock_outputs = {
+    cluster_endpoint = "mock-cluster-output"
+    cluster_certificate_authority_data = "mock-cert-data"
+  }
 }
 
 # This unit's module (modules/aws/external-secrets/crds) uses a helm_release resource, which
