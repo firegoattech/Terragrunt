@@ -25,7 +25,7 @@ generate "helm_provider" {
         exec = {
           api_version = "client.authentication.k8s.io/v1beta1"
           command     = "aws"
-          args        = ["eks", "get-token", "--cluster-name", "${dependency.cluster.outputs.cluster_name}", "--region", "${local.region_config.locals.aws_region_name}", "--output", "json"]
+          args        = ["eks", "get-token", "--cluster-name", "${local.cluster_config.locals.cluster_name}", "--region", "${local.region_config.locals.aws_region_name}", "--output", "json"]
         }
       }
     }
