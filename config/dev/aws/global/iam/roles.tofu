@@ -1,10 +1,10 @@
 locals {
   allowed_sub = [for branch in local.trusted_github_branches : "${local.sub_prefix}:ref:refs/heads/${branch}"]
   # FIXME: find a better place for these values
-  github_owner         = "jcastellani"
-  github_owner_id      = "2117600"
+  github_owner         = "firegoattech"
+  github_owner_id      = "269606181"
   github_repository    = "basic-rest-api"
-  github_repository_id = "1498439397"
+  github_repository_id = "1518773852"
   oidc_host   = "token.actions.githubusercontent.com"
   sub_prefix  = "repo:${local.github_owner}@${local.github_owner_id}/${local.github_repository}@${local.github_repository_id}"
   # GitHub Actions CI builds for the following branches can assume the GitHubActions role and push built images to ECR.
